@@ -1,0 +1,54 @@
+========================================
+  NeuralTrident - Инструкция по запуску
+========================================
+
+Требуется:
+  - Python 3.11+
+  - Node.js 18+
+
+========================================
+ПЕРВЫЙ ЗАПУСК (настройка)
+========================================
+
+1. Бэкенд (Python):
+   cd "c:\Users\Артём Дубов\Desktop\NeuralTridentPython\python-backend"
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+
+2. Фронтенд (Node.js):
+   cd "c:\Users\Артём Дубов\Desktop\NeuralTridentPython\client"
+   npm install
+
+========================================
+ОБЫЧНЫЙ ЗАПУСК (2 консоли PowerShell)
+========================================
+
+Консоль 1 (Бэкенд):
+  cd "c:\Users\Артём Дубов\Desktop\NeuralTridentPython\python-backend"
+  venv\Scripts\activate
+  python -m uvicorn app.main:app --reload --host 0.0.0.0 --port 8081
+
+  ИЛИ просто запустите ЗАПУСК.bat
+
+Консоль 2 (Фронтенд):
+  cd "c:\Users\Артём Дубов\Desktop\NeuralTridentPython\client"
+  npm start
+
+========================================
+ДОСТУП
+========================================
+
+Фронтенд: http://localhost:3000
+Бэкенд:   http://localhost:8081
+Swagger:  http://localhost:8081/docs
+
+========================================
+ТЕСТОВЫЕ ДАННЫЕ
+========================================
+
+После первого запуска бэкенда автоматически создадутся:
+  - Английский набор (100 слов)
+  - Испанский набор (50 слов)
+
+========================================

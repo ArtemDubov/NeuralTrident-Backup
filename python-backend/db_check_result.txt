@@ -1,0 +1,6 @@
+Total card sets: 3
+Max id: 3
+Sets:
+  id=1, title=Английский - Топ 100 слов, author=1, cards=99
+  id=2, title=Испанский - Топ 50 слов, author=1, cards=50
+  id=3, title=Мяу, author=2, cards=2

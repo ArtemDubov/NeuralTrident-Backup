@@ -1,0 +1,17 @@
+Last 10 card sets:
+  id=3, title=Мяу, author=2, public=1
+    cards: 2
+  id=2, title=Испанский - Топ 50 слов, author=1, public=1
+    cards: 50
+  id=1, title=Английский - Топ 100 слов, author=1, public=1
+    cards: 99
+
+Checking sets 23 and 25:
+  Set 23: DOES NOT EXIST
+  Set 25: DOES NOT EXIST
+
+Max set id: 3
+
+Users:
+  id=1, email=system@neuraltrident.com, name=NeuralTrident System
+  id=2, email=aaaaaa@email.com, name=Test User
